@@ -1,0 +1,88 @@
+export const galleryItems = [
+  {
+    id: 1,
+    src: '/images/slider1.jpg',
+    title: 'Gold Chain Making Machine',
+    category: 'Machines',
+    desc: 'Precision machine for gold jewellery chain production',
+  },
+  {
+    id: 2,
+    src: '/images/slider2.jpg',
+    title: 'Automatic Chain Production',
+    category: 'Machines',
+    desc: 'Smooth and high-speed chain making process',
+  },
+  {
+    id: 3,
+    src: '/images/slider3.jpg',
+    title: 'Advanced Chain Machine Setup',
+    category: 'Machines',
+    desc: 'Reliable setup for consistent chain quality',
+  },
+  {
+    id: 4,
+    src: '/images/product1.jpg',
+    title: 'Box Chain Machine',
+    category: 'Products',
+    desc: 'Automatic gold box chain making machine',
+  },
+  {
+    id: 5,
+    src: '/images/product2.jpg',
+    title: 'Curb Chain Machine',
+    category: 'Products',
+    desc: 'Heavy-duty curb chain making machine',
+  },
+  {
+    id: 6,
+    src: '/images/product3.jpg',
+    title: 'Ball Chain Machine',
+    category: 'Products',
+    desc: 'Uniform ball and bead chain production',
+  },
+  {
+    id: 7,
+    src: '/images/product4.jpg',
+    title: 'Rope Chain Machine',
+    category: 'Products',
+    desc: 'Precision rope chain making solution',
+  },
+  {
+    id: 8,
+    src: '/images/product5.jpg',
+    title: 'Chain Soldering Machine',
+    category: 'Products',
+    desc: 'Clean and strong soldering for chain joints',
+  },
+  {
+    id: 9,
+    src: '/images/product6.jpg',
+    title: 'Faceting Machine',
+    category: 'Products',
+    desc: 'Diamond cutting and faceting for premium finish',
+  },
+  {
+    id: 10,
+    src: '/images/about1.jpg',
+    title: 'Workshop & Manufacturing',
+    category: 'Workshop',
+    desc: 'Our manufacturing and machine assembly area',
+  },
+  {
+    id: 11,
+    src: '/images/about-engineer.jpg',
+    title: 'Machine Inspection',
+    category: 'Workshop',
+    desc: 'Quality check before machine dispatch',
+  },
+  {
+    id: 12,
+    src: '/images/why-choos.jpg',
+    title: 'Trusted Manufacturing',
+    category: 'Workshop',
+    desc: 'Built for performance and long service life',
+  },
+]
+
+export const galleryCategories = ['All', 'Machines', 'Products', 'Workshop']
